@@ -52,13 +52,13 @@
     "inquirer": "^6.5.2",
     "ioredis": "^4.14.0",
     "js-yaml": "^3.13.1",
-    "knex": "^0.15.2",
+    "knex": "^2.4.0",
     "later": "^1.2.0",
     "lodash": "^4.17.15",
     "log4js": "^6.4.0",
     "moment": "^2.24.0",
     "mysql": "^2.17.1",
-    "nodemailer": "^4.7.0",
+    "nodemailer": "^6.4.16",
     "oauth-1.0a": "^2.2.6",
     "paypal-rest-sdk": "^1.8.1",
     "qr-image": "^3.2.0",
@@ -69,7 +69,7 @@
     "sqlite3": "^4.1.0",
     "uuid": "^3.3.3",
     "web-push": "^3.3.5",
-    "ws": "^6.2.1"
+    "ws": "^7.4.6"
   },
   "repository": {
     "type": "git",
